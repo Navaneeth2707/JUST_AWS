@@ -1,0 +1,16 @@
+name: DEMO-Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  demo-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Just print
+        run: echo "Helllllo World"
+
+      - name: print name
+        run: echo "${{ github.actor }}"
